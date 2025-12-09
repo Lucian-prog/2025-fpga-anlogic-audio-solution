@@ -355,7 +355,7 @@ A: 尝试以下方法：
 
 如有问题，请通过以下方式联系：
 
-- 📧 Email: your.email@example.com
+- 📧 Email: 2512640924@qq.com
 - 💬 Issues: [GitHub Issues](https://github.com/yourusername/fpga-usb-audio-ssl/issues)
 
 ---
