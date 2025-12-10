@@ -280,9 +280,9 @@ python run_FFT_analyzer.py
 - [WangXuan95/FPGA-USB-Device](https://github.com/WangXuan95/FPGA-USB-Device) - USB核心参考
 - [markjay4k/Audio-Spectrum-Analyzer](https://github.com/markjay4k/Audio-Spectrum-Analyzer-in-Python) - FFT分析器参考
 - [小梅哥FPGA](https://item.taobao.com/item.htm?id=872098085076) - 板卡来源
+- [硬件来源](https://item.taobao.com/item.htm?id=591820993474) - 麦克风阵列/扩展板
 - [安路科技](http://www.anlogic.com/) - FPGA平台支持
 - 全国大学生FPGA创新设计竞赛组委会
-
 ---
 
 <p align="center">
