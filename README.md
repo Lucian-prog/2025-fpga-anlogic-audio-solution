@@ -182,7 +182,7 @@ python run_FFT_analyzer.py
 
 ### 1. 克隆仓库
 ```bash
-git clone https://github.com/Lucian-prog/2025-fpga-anlogic.git
+git clone https://github.com/Lucian-prog/2025-fpga-anlogic-audio-solution
 cd 2025-fpga-anlogic
 ```
 
